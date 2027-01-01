@@ -3,7 +3,7 @@
 Download pre-built, self-contained **Windows x64 installers (`Setup.exe`)** for **ERPNext for Windows** — native Python, MariaDB, Redis, Node Socket.IO, and Waitress (**zero Docker, zero WSL, zero Linux VM**).
 
 - **Latest Download:** [Releases Page](https://github.com/vm9634/fwp-windows-releases/releases/latest)
-- **Clean Open-Source Code:** [vm9634/erpnext-for-windows](https://github.com/vm9634/erpnext-for-windows)
+- **Clean Open-Source Code:** [vm9634/fwp-windows-platform-public](https://github.com/vm9634/fwp-windows-platform-public)
 - **License:** [GNU General Public License v3.0](LICENSE)
 
 ## Quick Start
