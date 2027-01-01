@@ -1,0 +1,50 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & local runtime configs (NEVER commit)
+.env
+.env.*
+.dev.vars
+*.secret
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
+credentials.json
+fwp_settings.json
+data_root.txt
+backups_root.txt
+logs_root.txt
+
+# Local databases, backups, logs & build artifacts
+data/
+sites/
+logs/
+backups/
+runtime/
+exports/
+packaging/dist/
+packaging/stage/
+packaging/pyi_build/
+*.db
+*.db-wal
+*.db-shm
+*.exe
+*.zip
+
+# Upstream clones (managed externally; pinned versions documented)
+upstream/*
+!upstream/PINNED_VERSIONS.md
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

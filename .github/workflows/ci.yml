@@ -1,0 +1,23 @@
+name: ERPNext for Windows CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  windows-contracts:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Windows compatibility, settings & Simple UI contract tests
+        run: python -m unittest -v tests/contracts/test_win_compat_contracts.py tests/contracts/test_fwp_settings.py tests/contracts/test_fwp_simple_ui.py
+
